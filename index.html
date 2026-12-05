@@ -133,6 +133,13 @@
   .style-list article .photo{aspect-ratio:1/1;overflow:hidden;margin-bottom:24px}
   .style-list .rain{display:flex;align-items:center;justify-content:center;border:1px solid #3A4140;background:#1B2022}
   .style-list .rain span{font-family:var(--serif-en);font-style:italic;font-size:clamp(40px,4vw,60px);line-height:1;color:#C9CEC8;text-align:center}
+  .fade2{position:relative}
+  .fade2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .fade2 img:nth-child(2){animation:fadeA 15s ease-in-out infinite}
+  .fade2 img:nth-child(3){animation:fadeB 15s ease-in-out infinite}
+  @keyframes fadeA{0%,28%{opacity:0}33%,61%{opacity:1}66%,100%{opacity:0}}
+  @keyframes fadeB{0%,61%{opacity:0}66%,95%{opacity:1}100%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.fade2 img:nth-child(n+2){animation:none;opacity:0}}
   .style-list h3{font-family:var(--serif-ko);font-weight:400;font-size:22px}
   .style-list .time{font-family:var(--serif-en);font-style:italic;font-size:17px;color:#A6ADA8;display:block;margin:4px 0 12px}
   .style-list p{font-size:15px;color:#C3C7C1}
@@ -319,10 +326,10 @@
       <p>가까운 사람들과 저녁을 함께 보내는 파티 스타일 웨딩입니다. 40인부터 72인까지 함께할 수 있습니다. <span class="nb">대관 시간은 16:00–18:30입니다.</span></p>
     </article>
     <article class="reveal">
-      <figure class="photo"><img src="rain-tent2.jpg" alt="전구를 단 투명 천막 아래 꽃길과 라탄 의자" loading="lazy"></figure>
+      <figure class="photo fade2"><img src="rain-umbrella.jpg" alt="투명 우산을 함께 쓰고 붉은 꽃길을 걷는 신랑신부의 뒷모습" loading="lazy" style="object-position:50% 80%"><img src="rain-tent2.jpg" alt="전구를 단 투명 천막 아래 꽃길과 라탄 의자" loading="lazy"><img src="rain-tent3.jpg" alt="소나무 숲 앞 투명 천막 아래 라탄 의자와 흰·하늘색 꽃길" loading="lazy"></figure>
       <h3>비 오는 날</h3>
       <span class="time">Rain or shine</span>
-      <p>비가 오면 대형 천막과 실내 공간에서 예식을 이어갑니다. 빗속에서 더 특별해진 하루를 여러 번 함께했습니다.</p>
+      <p>비가 오면 투명 우산으로 낭만을 더하고, 대형 천막을 세우거나 실내 공간에서도 예식을 진행합니다. 빗속에서 더 특별해진 하루를 여러 번 함께했습니다.</p>
     </article>
   </div>
 </section>
