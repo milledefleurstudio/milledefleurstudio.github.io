@@ -173,6 +173,13 @@
   .times li + li{padding-top:8px}
   .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}
 
+  .map-sketch{margin-top:32px;border:1px solid var(--line);overflow:hidden}
+  .map-sketch svg{display:block;width:100%;height:auto}
+  .map-sketch .m-name{font-family:var(--serif-en);font-style:italic;font-size:26px;fill:var(--pine);stroke:#EFEADF;stroke-width:7px;paint-order:stroke;stroke-linejoin:round}
+  .map-sketch .m-road{font-family:var(--sans);font-size:17px;fill:var(--ink-soft);letter-spacing:.02em}
+  .map-sketch .m-hw{font-family:var(--sans);font-size:14px;fill:#9A917F}
+  .map-sketch .m-ic{font-family:var(--sans);font-size:16px;fill:var(--ink)}
+  .map-sketch .m-n{font-family:var(--sans);font-size:14px;fill:#9A917F}
   /* 마지막 */
   .closing{position:relative;color:#fff;text-align:center;padding:0;height:86vh;min-height:520px;overflow:hidden}
   .closing img{position:absolute;inset:0}
@@ -389,6 +396,43 @@
     <figure><img src="scene-drinks.jpg" alt="정원 손수레와 양동이에 담긴 시원한 음료" loading="lazy"></figure>
     <figure><img src="night-table.jpg" alt="밤 숲속 전구 아래 긴 테이블과 샴페인 잔" loading="lazy"></figure>
     <figure><img src="scene-night.jpg" alt="전구 아래 밤 정원의 디저트 테이블" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="parking">
+  <div class="info">
+    <div class="reveal">
+      <span class="eyebrow">Parking</span>
+      <h2>주차 안내</h2>
+      <p class="lead">대전 야외웨딩 베뉴 중 가장 넓은 주차 공간을 갖추고 있습니다. 하객분들이 편하게 오실 수 있도록 준비해 두었습니다.</p>
+    </div>
+    <div class="reveal">
+      <dl>
+        <dt>위치</dt><dd>노은로 8차선 도로에서 200m 거리<br>유성IC에서 차로 약 10분</dd>
+        <dt>주차장</dt><dd>건물 앞과 뒤편 · 160–170대</dd>
+        <dt>추가 주차</dt><dd>도보 10분 거리 공터 이용 가능</dd>
+        <dt>셔틀</dt><dd>공터에서 밀드플레까지 셔틀 신청 가능</dd>
+      </dl>
+      <figure class="map-sketch">
+        <svg viewBox="140 40 600 570" role="img" aria-labelledby="mapT">
+          <title id="mapT">약도: 호남고속도로지선과 노은로 사이에 있는 밀드플레, 노은로는 동쪽에서 유성대로와 만납니다</title>
+          <rect x="140" y="0" width="600" height="640" fill="#EFEADF"/>
+          <path d="M210 640 L362 262 L394 0" fill="none" stroke="#DCD4C4" stroke-width="22" stroke-linecap="butt"/>
+          <path d="M210 640 L362 262 L394 0" fill="none" stroke="#F5F1E8" stroke-width="2" stroke-dasharray="10 10"/>
+          <path d="M700 0 C690 150 662 300 656 452 L648 640" fill="none" stroke="#C9BFAD" stroke-width="18" stroke-linecap="butt"/>
+          <path d="M440 0 C418 90 396 180 392 252 C405 330 450 400 530 438 C580 456 620 456 656 452" fill="none" stroke="#C9BFAD" stroke-width="18" stroke-linecap="round"/>
+          <path d="M360 344 L374 300 L390 262" fill="none" stroke="#C9BFAD" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="358" cy="348" r="30" fill="#2F3D33" opacity=".12"/>
+          <circle cx="358" cy="348" r="11" fill="#2F3D33"/>
+          <text x="334" y="353" text-anchor="end" class="m-name">Mille de fleur</text>
+          <text x="520" y="486" class="m-road">노은로 · 8차선</text>
+          <text x="684" y="250" class="m-road" transform="rotate(-84 684 250)">유성대로</text>
+          <text x="250" y="560" class="m-hw" transform="rotate(-68 250 560)">호남고속도로지선</text>
+          <text x="636" y="590" text-anchor="end" class="m-ic">유성IC 방면 · 약 10분 ↓</text>
+          <text x="726" y="72" text-anchor="end" class="m-n">N ↑</text>
+        </svg>
+      </figure>
+    </div>
   </div>
 </section>
 

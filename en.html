@@ -173,6 +173,13 @@
   .times li + li{padding-top:8px}
   .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}
 
+  .map-sketch{margin-top:32px;border:1px solid var(--line);overflow:hidden}
+  .map-sketch svg{display:block;width:100%;height:auto}
+  .map-sketch .m-name{font-family:var(--serif-en);font-style:italic;font-size:26px;fill:var(--pine);stroke:#EFEADF;stroke-width:7px;paint-order:stroke;stroke-linejoin:round}
+  .map-sketch .m-road{font-family:var(--sans);font-size:17px;fill:var(--ink-soft);letter-spacing:.02em}
+  .map-sketch .m-hw{font-family:var(--sans);font-size:14px;fill:#9A917F}
+  .map-sketch .m-ic{font-family:var(--sans);font-size:16px;fill:var(--ink)}
+  .map-sketch .m-n{font-family:var(--sans);font-size:14px;fill:#9A917F}
   /* 마지막 */
   .closing{position:relative;color:#fff;text-align:center;padding:0;height:86vh;min-height:520px;overflow:hidden}
   .closing img{position:absolute;inset:0}
@@ -389,6 +396,43 @@
     <figure><img src="scene-drinks.jpg" alt="Chilled drinks in a garden wheelbarrow and buckets" loading="lazy"></figure>
     <figure><img src="night-table.jpg" alt="Long table and champagne coupes under string lights in the woods at night" loading="lazy"></figure>
     <figure><img src="scene-night.jpg" alt="Dessert table in the garden at night under string lights" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="parking">
+  <div class="info">
+    <div class="reveal">
+      <span class="eyebrow">Parking</span>
+      <h2>Parking &amp; shuttle</h2>
+      <p class="lead">We have the largest parking of any outdoor wedding venue in Daejeon, so your guests can arrive with ease.</p>
+    </div>
+    <div class="reveal">
+      <dl>
+        <dt>Location</dt><dd>200 m from Noeun-ro, an eight-lane road<br>About 10 minutes by car from Yuseong IC</dd>
+        <dt>On site</dt><dd>In front of and behind the building · 160–170 cars</dd>
+        <dt>Overflow</dt><dd>An open lot within a 10-minute walk</dd>
+        <dt>Shuttle</dt><dd>A shuttle from the lot to Mille de fleur is available on request</dd>
+      </dl>
+      <figure class="map-sketch">
+        <svg viewBox="140 40 600 570" role="img" aria-labelledby="mapT">
+          <title id="mapT">Map: Mille de fleur sits between the Honam Expressway branch and Noeun-ro, which meets Yuseong-daero to the east</title>
+          <rect x="140" y="0" width="600" height="640" fill="#EFEADF"/>
+          <path d="M210 640 L362 262 L394 0" fill="none" stroke="#DCD4C4" stroke-width="22" stroke-linecap="butt"/>
+          <path d="M210 640 L362 262 L394 0" fill="none" stroke="#F5F1E8" stroke-width="2" stroke-dasharray="10 10"/>
+          <path d="M700 0 C690 150 662 300 656 452 L648 640" fill="none" stroke="#C9BFAD" stroke-width="18" stroke-linecap="butt"/>
+          <path d="M440 0 C418 90 396 180 392 252 C405 330 450 400 530 438 C580 456 620 456 656 452" fill="none" stroke="#C9BFAD" stroke-width="18" stroke-linecap="round"/>
+          <path d="M360 344 L374 300 L390 262" fill="none" stroke="#C9BFAD" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="358" cy="348" r="30" fill="#2F3D33" opacity=".12"/>
+          <circle cx="358" cy="348" r="11" fill="#2F3D33"/>
+          <text x="334" y="353" text-anchor="end" class="m-name">Mille de fleur</text>
+          <text x="520" y="486" class="m-road">Noeun-ro · 8 lanes</text>
+          <text x="684" y="250" class="m-road" transform="rotate(-84 684 250)">Yuseong-daero</text>
+          <text x="250" y="560" class="m-hw" transform="rotate(-68 250 560)">Honam Expwy branch</text>
+          <text x="636" y="590" text-anchor="end" class="m-ic">To Yuseong IC · about 10 min ↓</text>
+          <text x="726" y="72" text-anchor="end" class="m-n">N ↑</text>
+        </svg>
+      </figure>
+    </div>
   </div>
 </section>
 
