@@ -129,7 +129,7 @@
   /* 예식 스타일 */
   .styles{background:var(--night);color:#EDE8DE}
   .styles .eyebrow{color:#A6ADA8}
-  .style-list{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,36px);margin-top:clamp(48px,6vw,80px)}
+  .style-list{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.4vw,36px);margin-top:clamp(48px,6vw,80px)}
   .style-list article .photo{aspect-ratio:1/1;overflow:hidden;margin-bottom:24px}
   .style-list .rain{display:flex;align-items:center;justify-content:center;border:1px solid #3A4140;background:#1B2022}
   .style-list .rain span{font-family:var(--serif-en);font-style:italic;font-size:clamp(40px,4vw,60px);line-height:1;color:#C9CEC8;text-align:center}
@@ -140,6 +140,16 @@
   @keyframes fadeA{0%,28%{opacity:0}33%,61%{opacity:1}66%,100%{opacity:0}}
   @keyframes fadeB{0%,61%{opacity:0}66%,95%{opacity:1}100%{opacity:0}}
   @media (prefers-reduced-motion:reduce){.fade2 img:nth-child(n+2){animation:none;opacity:0}}
+  .fade6{position:relative}
+  .fade6 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:fade6 18s linear infinite}
+  .fade6 img:nth-child(1){animation-delay:-0.8s}
+  .fade6 img:nth-child(2){animation-delay:2.2s}
+  .fade6 img:nth-child(3){animation-delay:5.2s}
+  .fade6 img:nth-child(4){animation-delay:8.2s}
+  .fade6 img:nth-child(5){animation-delay:11.2s}
+  .fade6 img:nth-child(6){animation-delay:14.2s}
+  @keyframes fade6{0%{opacity:0}4.5%{opacity:1}17%{opacity:1}21.5%{opacity:0}100%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.fade6 img{animation:none}.fade6 img:first-child{opacity:1}}
   .style-list h3{font-family:var(--serif-ko);font-weight:400;font-size:22px}
   .style-list .time{font-family:var(--serif-en);font-style:italic;font-size:17px;color:#A6ADA8;display:block;margin:4px 0 12px}
   .style-list p{font-size:15px;color:#C3C7C1}
@@ -159,6 +169,12 @@
   .included strong{color:var(--ink);font-weight:500}
 
   /* 갤러리 */
+  #special{padding-bottom:0}
+  .special-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,6vw,96px);align-items:center}
+  .special-text .lead{margin-top:20px}
+  .special-text h2+.lead{margin-top:32px}
+  .special-photo img{width:100%;aspect-ratio:1379/1113;object-fit:cover;display:block}
+  @media (max-width:900px){.special-grid{grid-template-columns:1fr}}
   .gallery{padding-left:0;padding-right:0}
   .gallery .head{padding:0 var(--gutter)}
   .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:clamp(40px,5vw,64px) var(--gutter) 0}
@@ -193,7 +209,7 @@
     .closing .inner{order:1;align-items:flex-start;justify-content:center;padding:0 var(--gutter)}
   }
   @media (min-width:640px) and (max-width:900px){
-    .style-list{grid-template-columns:repeat(3,1fr)!important}
+    .style-list{grid-template-columns:repeat(2,1fr)!important}
   }
   @media (max-width:380px){
     .nav .logo{font-size:22px}
@@ -327,10 +343,16 @@
       <p>A ceremony on the lawn, in natural light falling through the pines. An after-party is available for daytime weddings, too.</p>
     </article>
     <article class="reveal">
+      <figure class="photo fade6"><img src="evening-party-1.jpg" alt="A long table with pink napkins under string lights in the pine forest" loading="lazy"><img src="evening-party-2.jpg" alt="A drinks and dessert table under string lights in the night garden" loading="lazy" style="object-position:50% 85%"><img src="evening-party-3.jpg" alt="A mirror sign, wine buckets and a dessert table on the lawn at night" loading="lazy"><img src="evening-party-4.jpg" alt="Guests holding sparklers at long tables under string lights" loading="lazy"><img src="evening-party-5.jpg" alt="Yellow flowers, lemons and candles on a long indoor table" loading="lazy"><img src="evening-party-6.jpg" alt="A wedding cake and champagne tower beside a floral arrangement" loading="lazy" style="object-position:50% 22%"></figure>
+      <h3>Evening Wedding &amp; After-Party</h3>
+      <span class="time">Sat 17:00 – 21:00</span>
+      <p>Say your vows on the lawn as the sun sets and the string lights come on one by one, then move to a long table in the forest and carry the evening on with those closest to you. Depending on guest numbers and the weather, it takes place under the pines in front of the house or indoors.</p>
+    </article>
+    <article class="reveal">
       <figure class="photo"><img src="evening-garden.jpg" alt="Long tables under string lights at dusk" loading="lazy"></figure>
       <h3>Evening Party Wedding</h3>
       <span class="time">Sat 17:00</span>
-      <p>A party-style wedding, spending the evening with those closest to you. For 40 to 72 guests. <span class="nb">Venue hire 16:00–18:30.</span></p>
+      <p>At Mille de fleur, we break the usual mould: the ceremony itself can be held as a party. For 40 to 72 guests, <span class="nb">venue hire 16:00–18:30.</span><br>We create a time filled only with the story of the two of you.</p>
     </article>
     <article class="reveal">
       <figure class="photo fade2"><img src="rain-tent2.jpg" alt="Flower-lined aisle and rattan chairs under a clear tent with string lights" loading="lazy"><img src="rain-umbrella.jpg" alt="A bride and groom walking down a red flower aisle under a clear umbrella" loading="lazy" style="object-position:50% 80%"><img src="rain-tent3.jpg" alt="Rattan chairs under clear tents and a white and pale-blue flower aisle before the pine forest" loading="lazy"></figure>
@@ -381,10 +403,23 @@
   </div>
   <div class="included reveal">
     <span><strong>Included in every package</strong> · <span class="nb">venue hire</span> · <span class="nb">full wedding direction</span> · <span class="nb">sound</span> · <span class="nb">floral styling</span> · <span class="nb">welcome drinks</span> · <span class="nb">tables and chairs</span> · <span class="nb">parasols</span> · <span class="nb">rain supplies</span> · <span class="nb">reception desk items</span> · <span class="nb">parking guidance</span></span>
-    <span>Pricing and options are shared during your consultation.</span>
+    <span>Full details are shared during your consultation.</span>
   </div>
 </section>
 
+
+<section id="special">
+  <div class="special-grid">
+    <div class="special-text reveal">
+      <span class="eyebrow">Only at Mille de fleur</span>
+      <h2>What makes Mille de fleur special</h2>
+      <p class="lead">We run no other business here: the space exists for weddings alone, and our whole team brings heartfelt care to every single ceremony.</p>
+      <p class="lead">We do not sell the soft drinks or alcohol served at the dining tables, which eases the cost for the couple. You can bring whatever kinds and amounts you like.</p>
+      <p class="lead">Dining is currently provided by Yewon Buffet, led by a chef with 30 years of experience from five-star hotels. Four years of happy reviews from couples at Mille de fleur speak for its flavour, fair pricing and attentive service.</p>
+    </div>
+    <figure class="special-photo reveal"><img src="special-building.jpg" alt="The Mille de fleur house among the pines beyond the lawn" loading="lazy"></figure>
+  </div>
+</section>
 
 <section class="gallery" aria-label="Gallery">
   <div class="head reveal">
@@ -395,7 +430,7 @@
     <figure><img src="scene-spring.jpg" alt="Pink flowers on a pine table in spring sunlight, in front of the house" loading="lazy"></figure>
     <figure><img src="scene-drinks.jpg" alt="Chilled drinks in a garden wheelbarrow and buckets" loading="lazy"></figure>
     <figure><img src="night-table.jpg" alt="Long table and champagne coupes under string lights in the woods at night" loading="lazy"></figure>
-    <figure><img src="scene-night.jpg" alt="Dessert table in the garden at night under string lights" loading="lazy"></figure>
+    <figure><img src="scene-dessert.jpg" alt="Desserts and fruit on a wooden table in the garden before the house" loading="lazy"></figure>
   </div>
 </section>
 

@@ -129,7 +129,7 @@
   /* 예식 스타일 */
   .styles{background:var(--night);color:#EDE8DE}
   .styles .eyebrow{color:#A6ADA8}
-  .style-list{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,36px);margin-top:clamp(48px,6vw,80px)}
+  .style-list{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.4vw,36px);margin-top:clamp(48px,6vw,80px)}
   .style-list article .photo{aspect-ratio:1/1;overflow:hidden;margin-bottom:24px}
   .style-list .rain{display:flex;align-items:center;justify-content:center;border:1px solid #3A4140;background:#1B2022}
   .style-list .rain span{font-family:var(--serif-en);font-style:italic;font-size:clamp(40px,4vw,60px);line-height:1;color:#C9CEC8;text-align:center}
@@ -140,6 +140,16 @@
   @keyframes fadeA{0%,28%{opacity:0}33%,61%{opacity:1}66%,100%{opacity:0}}
   @keyframes fadeB{0%,61%{opacity:0}66%,95%{opacity:1}100%{opacity:0}}
   @media (prefers-reduced-motion:reduce){.fade2 img:nth-child(n+2){animation:none;opacity:0}}
+  .fade6{position:relative}
+  .fade6 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:fade6 18s linear infinite}
+  .fade6 img:nth-child(1){animation-delay:-0.8s}
+  .fade6 img:nth-child(2){animation-delay:2.2s}
+  .fade6 img:nth-child(3){animation-delay:5.2s}
+  .fade6 img:nth-child(4){animation-delay:8.2s}
+  .fade6 img:nth-child(5){animation-delay:11.2s}
+  .fade6 img:nth-child(6){animation-delay:14.2s}
+  @keyframes fade6{0%{opacity:0}4.5%{opacity:1}17%{opacity:1}21.5%{opacity:0}100%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.fade6 img{animation:none}.fade6 img:first-child{opacity:1}}
   .style-list h3{font-family:var(--serif-ko);font-weight:400;font-size:22px}
   .style-list .time{font-family:var(--serif-en);font-style:italic;font-size:17px;color:#A6ADA8;display:block;margin:4px 0 12px}
   .style-list p{font-size:15px;color:#C3C7C1}
@@ -159,6 +169,12 @@
   .included strong{color:var(--ink);font-weight:500}
 
   /* 갤러리 */
+  #special{padding-bottom:0}
+  .special-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,6vw,96px);align-items:center}
+  .special-text .lead{margin-top:20px}
+  .special-text h2+.lead{margin-top:32px}
+  .special-photo img{width:100%;aspect-ratio:1379/1113;object-fit:cover;display:block}
+  @media (max-width:900px){.special-grid{grid-template-columns:1fr}}
   .gallery{padding-left:0;padding-right:0}
   .gallery .head{padding:0 var(--gutter)}
   .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:clamp(40px,5vw,64px) var(--gutter) 0}
@@ -193,7 +209,7 @@
     .closing .inner{order:1;align-items:flex-start;justify-content:center;padding:0 var(--gutter)}
   }
   @media (min-width:640px) and (max-width:900px){
-    .style-list{grid-template-columns:repeat(3,1fr)!important}
+    .style-list{grid-template-columns:repeat(2,1fr)!important}
   }
   @media (max-width:380px){
     .nav .logo{font-size:22px}
@@ -327,10 +343,16 @@
       <p>소나무 사이로 쏟아지는 자연광 아래, 잔디마당 위에서 올리는 예식입니다. 낮에도 2부 파티를 이어갈 수 있습니다.</p>
     </article>
     <article class="reveal">
+      <figure class="photo fade6"><img src="evening-party-1.jpg" alt="소나무 숲속 전구 아래 차려진 긴 테이블과 분홍 냅킨" loading="lazy"><img src="evening-party-2.jpg" alt="밤 정원 전구 불빛 아래 음료와 디저트 테이블" loading="lazy" style="object-position:50% 85%"><img src="evening-party-3.jpg" alt="밤 잔디 위 거울 사인과 와인 바구니, 디저트 테이블" loading="lazy"><img src="evening-party-4.jpg" alt="전구 아래 긴 테이블에서 스파클러를 든 하객들" loading="lazy"><img src="evening-party-5.jpg" alt="실내 긴 테이블 위 노란 꽃과 레몬, 촛불" loading="lazy"><img src="evening-party-6.jpg" alt="꽃 장식 옆 웨딩 케이크와 샴페인 타워" loading="lazy" style="object-position:50% 22%"></figure>
+      <h3>저녁 예식 그리고 2부 파티</h3>
+      <span class="time">Sat 17:00 – 21:00</span>
+      <p>노을이 내려앉고 전구 불빛이 하나둘 켜지는 잔디마당에서 예식을 올리고, 숲속 긴 테이블로 자리를 옮겨 가까운 사람들과 2부 파티로 저녁을 이어갑니다. 인원과 기상 상황에 따라 건물 앞 소나무 아래나 실내에서 진행합니다.</p>
+    </article>
+    <article class="reveal">
       <figure class="photo"><img src="evening-garden.jpg" alt="해 질 녘 전구 아래 차려진 긴 테이블" loading="lazy"></figure>
       <h3>이브닝 파티 웨딩</h3>
       <span class="time">Sat 17:00</span>
-      <p>가까운 사람들과 저녁을 함께 보내는 파티 스타일 웨딩입니다. 40인부터 72인까지 함께할 수 있습니다. <span class="nb">대관 시간은 16:00–18:30입니다.</span></p>
+      <p>밀드플레에서는 기존의 틀을 깨고 파티 스타일로 본식을 진행할 수 있습니다. 40인부터 72인까지 함께할 수 있고, <span class="nb">대관 시간은 16:00–18:30입니다.</span><br>두 사람의 이야기로만 가득 찬 시간을 만들어 드립니다.</p>
     </article>
     <article class="reveal">
       <figure class="photo fade2"><img src="rain-tent2.jpg" alt="전구를 단 투명 천막 아래 꽃길과 라탄 의자" loading="lazy"><img src="rain-umbrella.jpg" alt="투명 우산을 함께 쓰고 붉은 꽃길을 걷는 신랑신부의 뒷모습" loading="lazy" style="object-position:50% 80%"><img src="rain-tent3.jpg" alt="소나무 숲 앞 투명 천막 아래 라탄 의자와 흰·하늘색 꽃길" loading="lazy"></figure>
@@ -381,10 +403,23 @@
   </div>
   <div class="included reveal">
     <span><strong>모든 패키지 포함</strong> · <span class="nb">대관</span> · <span class="nb">예식 전체 디렉팅</span> · <span class="nb">음향</span> · <span class="nb">플라워 연출</span> · <span class="nb">웰컴드링크</span> · <span class="nb">테이블과 의자</span> · <span class="nb">파라솔</span> · <span class="nb">우천 용품</span> · <span class="nb">접수대 물품</span> · <span class="nb">주차 안내</span></span>
-    <span>금액과 옵션은 상담에서 안내해 드립니다.</span>
+    <span>자세한 사항은 상담에서 안내해 드립니다.</span>
   </div>
 </section>
 
+
+<section id="special">
+  <div class="special-grid">
+    <div class="special-text reveal">
+      <span class="eyebrow">Only at Mille de fleur</span>
+      <h2>밀드플레만의 특별함</h2>
+      <p class="lead">밀드플레는 다른 영업 없이 오직 예식만을 위해 운영합니다. 모든 스태프가 예식 하나하나에 정성을 다해 함께합니다.</p>
+      <p class="lead">식사 테이블의 음료와 주류는 따로 판매하지 않습니다. 원하시는 종류와 수량만큼 직접 준비하실 수 있어 신랑 신부님의 부담을 덜어 드립니다.</p>
+      <p class="lead">현재 식사는 특급 호텔 출신, 30년 경력의 예원뷔페가 맡고 있습니다. 맛과 합리적인 금액, 최선의 서비스는 지난 4년간 밀드플레에서 남겨 주신 만족스러운 식사 후기가 증명합니다.</p>
+    </div>
+    <figure class="special-photo reveal"><img src="special-building.jpg" alt="잔디마당 너머 소나무 사이의 밀드플레 건물" loading="lazy"></figure>
+  </div>
+</section>
 
 <section class="gallery" aria-label="갤러리">
   <div class="head reveal">
@@ -395,7 +430,7 @@
     <figure><img src="scene-spring.jpg" alt="봄 햇살 아래 원목 테이블 위 분홍 꽃과 밀드플레 건물" loading="lazy"></figure>
     <figure><img src="scene-drinks.jpg" alt="정원 손수레와 양동이에 담긴 시원한 음료" loading="lazy"></figure>
     <figure><img src="night-table.jpg" alt="밤 숲속 전구 아래 긴 테이블과 샴페인 잔" loading="lazy"></figure>
-    <figure><img src="scene-night.jpg" alt="전구 아래 밤 정원의 디저트 테이블" loading="lazy"></figure>
+    <figure><img src="scene-dessert.jpg" alt="건물 앞 정원 원목 테이블 위 디저트와 과일" loading="lazy"></figure>
   </div>
 </section>
 
